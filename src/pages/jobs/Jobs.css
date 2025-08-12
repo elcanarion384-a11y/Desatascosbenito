@@ -1,0 +1,57 @@
+
+.jobs-background{
+    justify-content: center;
+}
+.heroo{
+    max-width: 1250px;
+    margin:auto;
+    padding: 20px;
+    display:flex;
+    gap:20px;
+    background:greenyellow;
+    justify-content: center;
+}
+.red-box{
+    max-width: 1250px;
+    padding:10px;
+    display:flex;
+    background-color: red;
+    align-items: center;
+}
+.text-fonta{
+    margin-left:20px;
+    color:white;
+}
+.text-fonta p{
+    margin-left:10px;
+}
+.red-box button{
+    color:black;
+    margin-right: 10px;
+    background-color: greenyellow;
+    padding:10px;
+    border-radius: 10px;
+}
+.funcion-buttons{
+    display:flex;
+    align-items: center;
+    gap:10px;
+    margin-left:15px;
+    max-width: 1200px;
+}
+.funcion-buttons button{
+    gap:10px;
+    background-color: white;
+    color:rgb(0, 0, 0);
+    border-color:#ddd;
+    text-align: left;
+}
+.funcion h1{
+    text-align: center;
+    margin-top:10px;
+    margin-bottom: 10px;
+}
+.funcion {
+    margin-bottom:10px;
+    max-width: 1000px;
+}
